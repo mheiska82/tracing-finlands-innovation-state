@@ -22,6 +22,7 @@ The two series are different genres: coalition agreements versus expert policy g
 
 ```
 README.md                      this overview
+dashboard/                     offline copy of "Words first, money later" and the data behind it
 project1/                      Project 1: government programmes
   PROJECT1.md                  overview, research questions, sub-projects
   corpus/programmes.csv        shared corpus list (32 programmes, 2 human benchmarks, 5 context documents)
