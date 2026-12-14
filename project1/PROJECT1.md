@@ -11,8 +11,7 @@ This is an AI-assisted research tool for the history of Finnish innovation polic
 
 It is a personal side project. It uses public data only, and it does not profile named individuals.
 
-- **Code:** [github.com/mheiska82/innovation_ai_test](https://github.com/mheiska82/innovation_ai_test)
-- **Plan:** [project plan doc](https://claude.ai/artifact/UWkWKbdpyKRT3nZfL5VuMR)
+- **Code:** [github.com/mheiska82/tracing-finlands-innovation-state](https://github.com/mheiska82/tracing-finlands-innovation-state)
 - **Results:** [interactive dashboard](https://claude.ai/artifact/8K3c4xNdN4Ppdoh8b2S1rr)
 
 ## 2. Research questions
@@ -83,7 +82,7 @@ Each research question is a sub-project with its own method, files and status. A
 | | Question | Status | Main document |
 |---|---|---|---|
 | **1.1 Vocabulary** | Which concepts dominate each decade? | Tracker v0.1, 30 programmes | [1.1_vocabulary/README.md](1.1_vocabulary/README.md) · [Dashboard 1](https://claude.ai/artifact/8K3c4xNdN4Ppdoh8b2S1rr) |
-| **1.2 Paradigms** | When does the theory of prosperity change? | Analysis v3: 560 claims, 10 programmes 1987–2023 + AN2008 fully coded (unvalidated) | [1.2_paradigms/analysis_q2_v3.md](1.2_paradigms/analysis_q2_v3.md) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) · [Said vs funded (R&D claims vs state budgets)](1.2_paradigms/said_vs_funded.md) · [Dashboard 4](https://claude.ai/artifact/9kvnpVHKr248vjyVSJgyCe) · [Narrative dashboard](https://claude.ai/artifact/Mwxp27CDnwW6WLswLBUBch) |
+| **1.2 Paradigms** | When does the theory of prosperity change? | Analysis v3: 560 claims, 10 programmes 1987–2023 + AN2008 fully coded (unvalidated) | [1.2_paradigms/analysis_q2_v3.md](1.2_paradigms/analysis_q2_v3.md) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) · [Said vs funded (R&D claims vs state budgets)](1.2_paradigms/said_vs_funded.md) · [Narrative dashboard](https://claude.ai/artifact/Mwxp27CDnwW6WLswLBUBch) |
 | **1.3 Continuity** | Was the start-up ecosystem a continuation or a break? | Analysis v1: 26 instrument items, start-up vocabulary, growth-route test (unvalidated) | [1.3_continuity/analysis_q3_v1.md](1.3_continuity/analysis_q3_v1.md) |
 
 Question 4 (the Nokia question) needs firm and start-up data rather than policy documents. It will become a separate project when it starts. Project 1.2 already records the programmes' own framings of Nokia and ICT (hypothesis H2g).

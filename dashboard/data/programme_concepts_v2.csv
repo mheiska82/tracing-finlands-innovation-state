@@ -1,0 +1,691 @@
+document_id,government,year,decade,words,concept_id,concept,concept_fi,group,count,per_10k_words
+GP46,Miettunen,1961,1960,168,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP46,Miettunen,1961,1960,168,innovation,Innovation (any),innovaatio,core,0,0.0
+GP46,Miettunen,1961,1960,168,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP46,Miettunen,1961,1960,168,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP46,Miettunen,1961,1960,168,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP46,Miettunen,1961,1960,168,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP46,Miettunen,1961,1960,168,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP46,Miettunen,1961,1960,168,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP46,Miettunen,1961,1960,168,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP46,Miettunen,1961,1960,168,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP47,Karjalainen,1962,1960,765,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,3,39.22
+GP47,Karjalainen,1962,1960,765,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP47,Karjalainen,1962,1960,765,innovation,Innovation (any),innovaatio,core,0,0.0
+GP47,Karjalainen,1962,1960,765,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP47,Karjalainen,1962,1960,765,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP47,Karjalainen,1962,1960,765,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP47,Karjalainen,1962,1960,765,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP47,Karjalainen,1962,1960,765,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,13.07
+GP47,Karjalainen,1962,1960,765,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP47,Karjalainen,1962,1960,765,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP47,Karjalainen,1962,1960,765,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP48,Lehto,1963,1960,193,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP48,Lehto,1963,1960,193,innovation,Innovation (any),innovaatio,core,0,0.0
+GP48,Lehto,1963,1960,193,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP48,Lehto,1963,1960,193,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP48,Lehto,1963,1960,193,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP48,Lehto,1963,1960,193,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP48,Lehto,1963,1960,193,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,51.81
+GP48,Lehto,1963,1960,193,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP48,Lehto,1963,1960,193,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP48,Lehto,1963,1960,193,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP49,Virolainen,1964,1960,241,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP49,Virolainen,1964,1960,241,innovation,Innovation (any),innovaatio,core,0,0.0
+GP49,Virolainen,1964,1960,241,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP49,Virolainen,1964,1960,241,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP49,Virolainen,1964,1960,241,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP49,Virolainen,1964,1960,241,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP49,Virolainen,1964,1960,241,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,41.49
+GP49,Virolainen,1964,1960,241,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP49,Virolainen,1964,1960,241,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP49,Virolainen,1964,1960,241,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP50,Paasio,1966,1960,556,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP50,Paasio,1966,1960,556,innovation,Innovation (any),innovaatio,core,0,0.0
+GP50,Paasio,1966,1960,556,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP50,Paasio,1966,1960,556,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP50,Paasio,1966,1960,556,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP50,Paasio,1966,1960,556,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP50,Paasio,1966,1960,556,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP50,Paasio,1966,1960,556,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP50,Paasio,1966,1960,556,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP50,Paasio,1966,1960,556,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP51,Koivisto,1968,1960,856,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP51,Koivisto,1968,1960,856,innovation,Innovation (any),innovaatio,core,0,0.0
+GP51,Koivisto,1968,1960,856,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP51,Koivisto,1968,1960,856,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP51,Koivisto,1968,1960,856,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP51,Koivisto,1968,1960,856,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP51,Koivisto,1968,1960,856,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,11.68
+GP51,Koivisto,1968,1960,856,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP51,Koivisto,1968,1960,856,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP51,Koivisto,1968,1960,856,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP52,Aura,1970,1970,140,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP52,Aura,1970,1970,140,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP52,Aura,1970,1970,140,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP52,Aura,1970,1970,140,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP52,Aura,1970,1970,140,innovation,Innovation (any),innovaatio,core,0,0.0
+GP52,Aura,1970,1970,140,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP52,Aura,1970,1970,140,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP52,Aura,1970,1970,140,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP52,Aura,1970,1970,140,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP52,Aura,1970,1970,140,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP52,Aura,1970,1970,140,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP52,Aura,1970,1970,140,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP52,Aura,1970,1970,140,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP53,Karjalainen II,1970,1970,1747,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,research_development,R&D,tutkimus ja kehitys,core,1,5.72
+GP53,Karjalainen II,1970,1970,1747,innovation,Innovation (any),innovaatio,core,0,0.0
+GP53,Karjalainen II,1970,1970,1747,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP53,Karjalainen II,1970,1970,1747,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP53,Karjalainen II,1970,1970,1747,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP53,Karjalainen II,1970,1970,1747,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP53,Karjalainen II,1970,1970,1747,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,5.72
+GP53,Karjalainen II,1970,1970,1747,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP53,Karjalainen II,1970,1970,1747,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP53,Karjalainen II,1970,1970,1747,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP54,Aura II,1971,1970,488,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP54,Aura II,1971,1970,488,innovation,Innovation (any),innovaatio,core,0,0.0
+GP54,Aura II,1971,1970,488,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP54,Aura II,1971,1970,488,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP54,Aura II,1971,1970,488,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP54,Aura II,1971,1970,488,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP54,Aura II,1971,1970,488,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP54,Aura II,1971,1970,488,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP54,Aura II,1971,1970,488,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP54,Aura II,1971,1970,488,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP55,Paasio II,1972,1970,800,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP55,Paasio II,1972,1970,800,innovation,Innovation (any),innovaatio,core,0,0.0
+GP55,Paasio II,1972,1970,800,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP55,Paasio II,1972,1970,800,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP55,Paasio II,1972,1970,800,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP55,Paasio II,1972,1970,800,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP55,Paasio II,1972,1970,800,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP55,Paasio II,1972,1970,800,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP55,Paasio II,1972,1970,800,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP55,Paasio II,1972,1970,800,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP56,Sorsa,1972,1970,1810,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,1,5.52
+GP56,Sorsa,1972,1970,1810,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP56,Sorsa,1972,1970,1810,innovation,Innovation (any),innovaatio,core,0,0.0
+GP56,Sorsa,1972,1970,1810,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP56,Sorsa,1972,1970,1810,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP56,Sorsa,1972,1970,1810,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP56,Sorsa,1972,1970,1810,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP56,Sorsa,1972,1970,1810,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP56,Sorsa,1972,1970,1810,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP56,Sorsa,1972,1970,1810,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP56,Sorsa,1972,1970,1810,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP57,Liinamaa,1975,1970,52,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP57,Liinamaa,1975,1970,52,innovation,Innovation (any),innovaatio,core,0,0.0
+GP57,Liinamaa,1975,1970,52,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP57,Liinamaa,1975,1970,52,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP57,Liinamaa,1975,1970,52,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP57,Liinamaa,1975,1970,52,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP57,Liinamaa,1975,1970,52,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP57,Liinamaa,1975,1970,52,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP57,Liinamaa,1975,1970,52,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP57,Liinamaa,1975,1970,52,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP58,Miettunen II,1975,1970,217,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP58,Miettunen II,1975,1970,217,innovation,Innovation (any),innovaatio,core,0,0.0
+GP58,Miettunen II,1975,1970,217,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP58,Miettunen II,1975,1970,217,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP58,Miettunen II,1975,1970,217,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP58,Miettunen II,1975,1970,217,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP58,Miettunen II,1975,1970,217,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP58,Miettunen II,1975,1970,217,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP58,Miettunen II,1975,1970,217,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP58,Miettunen II,1975,1970,217,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP59,Miettunen III,1976,1970,379,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP59,Miettunen III,1976,1970,379,innovation,Innovation (any),innovaatio,core,0,0.0
+GP59,Miettunen III,1976,1970,379,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP59,Miettunen III,1976,1970,379,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP59,Miettunen III,1976,1970,379,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP59,Miettunen III,1976,1970,379,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP59,Miettunen III,1976,1970,379,competitiveness,Competitiveness,kilpailukyky,cross_cutting,0,0.0
+GP59,Miettunen III,1976,1970,379,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP59,Miettunen III,1976,1970,379,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP59,Miettunen III,1976,1970,379,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP60,Sorsa II,1977,1970,528,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP60,Sorsa II,1977,1970,528,innovation,Innovation (any),innovaatio,core,0,0.0
+GP60,Sorsa II,1977,1970,528,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP60,Sorsa II,1977,1970,528,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP60,Sorsa II,1977,1970,528,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP60,Sorsa II,1977,1970,528,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP60,Sorsa II,1977,1970,528,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,18.94
+GP60,Sorsa II,1977,1970,528,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP60,Sorsa II,1977,1970,528,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP60,Sorsa II,1977,1970,528,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP61,Koivisto II,1979,1970,1044,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,2,19.16
+GP61,Koivisto II,1979,1970,1044,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,research_development,R&D,tutkimus ja kehitys,core,1,9.58
+GP61,Koivisto II,1979,1970,1044,innovation,Innovation (any),innovaatio,core,0,0.0
+GP61,Koivisto II,1979,1970,1044,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP61,Koivisto II,1979,1970,1044,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP61,Koivisto II,1979,1970,1044,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP61,Koivisto II,1979,1970,1044,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP61,Koivisto II,1979,1970,1044,competitiveness,Competitiveness,kilpailukyky,cross_cutting,2,19.16
+GP61,Koivisto II,1979,1970,1044,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP61,Koivisto II,1979,1970,1044,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP61,Koivisto II,1979,1970,1044,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP62,Sorsa III,1982,1980,853,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,research_development,R&D,tutkimus ja kehitys,core,1,11.72
+GP62,Sorsa III,1982,1980,853,innovation,Innovation (any),innovaatio,core,0,0.0
+GP62,Sorsa III,1982,1980,853,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP62,Sorsa III,1982,1980,853,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP62,Sorsa III,1982,1980,853,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP62,Sorsa III,1982,1980,853,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP62,Sorsa III,1982,1980,853,competitiveness,Competitiveness,kilpailukyky,cross_cutting,2,23.45
+GP62,Sorsa III,1982,1980,853,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP62,Sorsa III,1982,1980,853,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP62,Sorsa III,1982,1980,853,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP63,Sorsa IV,1983,1980,1803,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,research_development,R&D,tutkimus ja kehitys,core,1,5.55
+GP63,Sorsa IV,1983,1980,1803,innovation,Innovation (any),innovaatio,core,0,0.0
+GP63,Sorsa IV,1983,1980,1803,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP63,Sorsa IV,1983,1980,1803,knowledge_competence,Knowledge and competence,osaaminen,nis_era,0,0.0
+GP63,Sorsa IV,1983,1980,1803,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP63,Sorsa IV,1983,1980,1803,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP63,Sorsa IV,1983,1980,1803,competitiveness,Competitiveness,kilpailukyky,cross_cutting,4,22.19
+GP63,Sorsa IV,1983,1980,1803,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,0,0.0
+GP63,Sorsa IV,1983,1980,1803,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP63,Sorsa IV,1983,1980,1803,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP64,Holkeri,1987,1980,2879,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,1,3.47
+GP64,Holkeri,1987,1980,2879,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,research_development,R&D,tutkimus ja kehitys,core,2,6.95
+GP64,Holkeri,1987,1980,2879,innovation,Innovation (any),innovaatio,core,0,0.0
+GP64,Holkeri,1987,1980,2879,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP64,Holkeri,1987,1980,2879,knowledge_competence,Knowledge and competence,osaaminen,nis_era,3,10.42
+GP64,Holkeri,1987,1980,2879,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP64,Holkeri,1987,1980,2879,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP64,Holkeri,1987,1980,2879,competitiveness,Competitiveness,kilpailukyky,cross_cutting,1,3.47
+GP64,Holkeri,1987,1980,2879,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,1,3.47
+GP64,Holkeri,1987,1980,2879,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,0,0.0
+GP64,Holkeri,1987,1980,2879,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP65,Aho,1991,1990,2718,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,1,3.68
+GP65,Aho,1991,1990,2718,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,research_development,R&D,tutkimus ja kehitys,core,2,7.36
+GP65,Aho,1991,1990,2718,innovation,Innovation (any),innovaatio,core,0,0.0
+GP65,Aho,1991,1990,2718,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP65,Aho,1991,1990,2718,knowledge_competence,Knowledge and competence,osaaminen,nis_era,3,11.04
+GP65,Aho,1991,1990,2718,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP65,Aho,1991,1990,2718,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP65,Aho,1991,1990,2718,competitiveness,Competitiveness,kilpailukyky,cross_cutting,9,33.11
+GP65,Aho,1991,1990,2718,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,1,3.68
+GP65,Aho,1991,1990,2718,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,1,3.68
+GP65,Aho,1991,1990,2718,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,venture_capital,Venture capital,pääomasijoitus,new_paradigm,1,3.68
+GP65,Aho,1991,1990,2718,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP65,Aho,1991,1990,2718,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,2,7.36
+GP65,Aho,1991,1990,2718,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP66,Lipponen,1995,1990,3869,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,4,10.34
+GP66,Lipponen,1995,1990,3869,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,research_development,R&D,tutkimus ja kehitys,core,3,7.75
+GP66,Lipponen,1995,1990,3869,innovation,Innovation (any),innovaatio,core,3,7.75
+GP66,Lipponen,1995,1990,3869,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,1,2.58
+GP66,Lipponen,1995,1990,3869,knowledge_competence,Knowledge and competence,osaaminen,nis_era,5,12.92
+GP66,Lipponen,1995,1990,3869,information_society,Information society,tietoyhteiskunta,nis_era,3,7.75
+GP66,Lipponen,1995,1990,3869,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP66,Lipponen,1995,1990,3869,competitiveness,Competitiveness,kilpailukyky,cross_cutting,11,28.43
+GP66,Lipponen,1995,1990,3869,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,2,5.17
+GP66,Lipponen,1995,1990,3869,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,venture_capital,Venture capital,pääomasijoitus,new_paradigm,1,2.58
+GP66,Lipponen,1995,1990,3869,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP66,Lipponen,1995,1990,3869,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,6,15.51
+GP66,Lipponen,1995,1990,3869,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP67,Lipponen II,1999,1990,6742,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,4,5.93
+GP67,Lipponen II,1999,1990,6742,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,1,1.48
+GP67,Lipponen II,1999,1990,6742,science_policy,Science policy,tiedepolitiikka,old_paradigm,1,1.48
+GP67,Lipponen II,1999,1990,6742,research_development,R&D,tutkimus ja kehitys,core,10,14.83
+GP67,Lipponen II,1999,1990,6742,innovation,Innovation (any),innovaatio,core,8,11.87
+GP67,Lipponen II,1999,1990,6742,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,3,4.45
+GP67,Lipponen II,1999,1990,6742,knowledge_competence,Knowledge and competence,osaaminen,nis_era,22,32.63
+GP67,Lipponen II,1999,1990,6742,information_society,Information society,tietoyhteiskunta,nis_era,12,17.8
+GP67,Lipponen II,1999,1990,6742,cluster,Clusters and centres of expertise,klusteri,nis_era,2,2.97
+GP67,Lipponen II,1999,1990,6742,competitiveness,Competitiveness,kilpailukyky,cross_cutting,15,22.25
+GP67,Lipponen II,1999,1990,6742,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,3,4.45
+GP67,Lipponen II,1999,1990,6742,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,4,5.93
+GP67,Lipponen II,1999,1990,6742,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,startup,Start-ups,startup-yritys,new_paradigm,1,1.48
+GP67,Lipponen II,1999,1990,6742,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,1,1.48
+GP67,Lipponen II,1999,1990,6742,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,digitalisation,Digitalisation,digitalisaatio,new_paradigm,1,1.48
+GP67,Lipponen II,1999,1990,6742,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP67,Lipponen II,1999,1990,6742,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,5,7.42
+GP67,Lipponen II,1999,1990,6742,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,1,0.82
+GP68,Jäätteenmäki,2003,2000,12191,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,2,1.64
+GP68,Jäätteenmäki,2003,2000,12191,science_policy,Science policy,tiedepolitiikka,old_paradigm,1,0.82
+GP68,Jäätteenmäki,2003,2000,12191,research_development,R&D,tutkimus ja kehitys,core,14,11.48
+GP68,Jäätteenmäki,2003,2000,12191,innovation,Innovation (any),innovaatio,core,5,4.1
+GP68,Jäätteenmäki,2003,2000,12191,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,knowledge_competence,Knowledge and competence,osaaminen,nis_era,35,28.71
+GP68,Jäätteenmäki,2003,2000,12191,information_society,Information society,tietoyhteiskunta,nis_era,29,23.79
+GP68,Jäätteenmäki,2003,2000,12191,cluster,Clusters and centres of expertise,klusteri,nis_era,3,2.46
+GP68,Jäätteenmäki,2003,2000,12191,competitiveness,Competitiveness,kilpailukyky,cross_cutting,30,24.61
+GP68,Jäätteenmäki,2003,2000,12191,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,4,3.28
+GP68,Jäätteenmäki,2003,2000,12191,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,21,17.23
+GP68,Jäätteenmäki,2003,2000,12191,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,startup,Start-ups,startup-yritys,new_paradigm,2,1.64
+GP68,Jäätteenmäki,2003,2000,12191,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,1,0.82
+GP68,Jäätteenmäki,2003,2000,12191,venture_capital,Venture capital,pääomasijoitus,new_paradigm,3,2.46
+GP68,Jäätteenmäki,2003,2000,12191,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,digitalisation,Digitalisation,digitalisaatio,new_paradigm,5,4.1
+GP68,Jäätteenmäki,2003,2000,12191,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP68,Jäätteenmäki,2003,2000,12191,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,8,6.56
+GP68,Jäätteenmäki,2003,2000,12191,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP70,Vanhanen II,2007,2000,16050,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,4,2.49
+GP70,Vanhanen II,2007,2000,16050,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,1,0.62
+GP70,Vanhanen II,2007,2000,16050,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,research_development,R&D,tutkimus ja kehitys,core,2,1.25
+GP70,Vanhanen II,2007,2000,16050,innovation,Innovation (any),innovaatio,core,22,13.71
+GP70,Vanhanen II,2007,2000,16050,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,1,0.62
+GP70,Vanhanen II,2007,2000,16050,knowledge_competence,Knowledge and competence,osaaminen,nis_era,34,21.18
+GP70,Vanhanen II,2007,2000,16050,information_society,Information society,tietoyhteiskunta,nis_era,9,5.61
+GP70,Vanhanen II,2007,2000,16050,cluster,Clusters and centres of expertise,klusteri,nis_era,3,1.87
+GP70,Vanhanen II,2007,2000,16050,competitiveness,Competitiveness,kilpailukyky,cross_cutting,32,19.94
+GP70,Vanhanen II,2007,2000,16050,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,5,3.12
+GP70,Vanhanen II,2007,2000,16050,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,16,9.97
+GP70,Vanhanen II,2007,2000,16050,growth_companies,Growth companies,kasvuyritys,new_paradigm,2,1.25
+GP70,Vanhanen II,2007,2000,16050,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,3,1.87
+GP70,Vanhanen II,2007,2000,16050,venture_capital,Venture capital,pääomasijoitus,new_paradigm,4,2.49
+GP70,Vanhanen II,2007,2000,16050,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,digitalisation,Digitalisation,digitalisaatio,new_paradigm,4,2.49
+GP70,Vanhanen II,2007,2000,16050,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP70,Vanhanen II,2007,2000,16050,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,7,4.36
+GP70,Vanhanen II,2007,2000,16050,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,1,0.62
+GP71,Kiviniemi,2010,2010,1124,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,research_development,R&D,tutkimus ja kehitys,core,1,8.9
+GP71,Kiviniemi,2010,2010,1124,innovation,Innovation (any),innovaatio,core,1,8.9
+GP71,Kiviniemi,2010,2010,1124,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP71,Kiviniemi,2010,2010,1124,knowledge_competence,Knowledge and competence,osaaminen,nis_era,2,17.79
+GP71,Kiviniemi,2010,2010,1124,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP71,Kiviniemi,2010,2010,1124,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP71,Kiviniemi,2010,2010,1124,competitiveness,Competitiveness,kilpailukyky,cross_cutting,3,26.69
+GP71,Kiviniemi,2010,2010,1124,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,1,8.9
+GP71,Kiviniemi,2010,2010,1124,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,1,8.9
+GP71,Kiviniemi,2010,2010,1124,growth_companies,Growth companies,kasvuyritys,new_paradigm,1,8.9
+GP71,Kiviniemi,2010,2010,1124,startup,Start-ups,startup-yritys,new_paradigm,1,8.9
+GP71,Kiviniemi,2010,2010,1124,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,1,8.9
+GP71,Kiviniemi,2010,2010,1124,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,digitalisation,Digitalisation,digitalisaatio,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP71,Kiviniemi,2010,2010,1124,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,2,17.79
+GP71,Kiviniemi,2010,2010,1124,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP72,Katainen,2011,2010,28190,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,9,3.19
+GP72,Katainen,2011,2010,28190,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,research_development,R&D,tutkimus ja kehitys,core,12,4.26
+GP72,Katainen,2011,2010,28190,innovation,Innovation (any),innovaatio,core,27,9.58
+GP72,Katainen,2011,2010,28190,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP72,Katainen,2011,2010,28190,knowledge_competence,Knowledge and competence,osaaminen,nis_era,44,15.61
+GP72,Katainen,2011,2010,28190,information_society,Information society,tietoyhteiskunta,nis_era,5,1.77
+GP72,Katainen,2011,2010,28190,cluster,Clusters and centres of expertise,klusteri,nis_era,1,0.35
+GP72,Katainen,2011,2010,28190,competitiveness,Competitiveness,kilpailukyky,cross_cutting,47,16.67
+GP72,Katainen,2011,2010,28190,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,13,4.61
+GP72,Katainen,2011,2010,28190,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,12,4.26
+GP72,Katainen,2011,2010,28190,growth_companies,Growth companies,kasvuyritys,new_paradigm,8,2.84
+GP72,Katainen,2011,2010,28190,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,1,0.35
+GP72,Katainen,2011,2010,28190,venture_capital,Venture capital,pääomasijoitus,new_paradigm,4,1.42
+GP72,Katainen,2011,2010,28190,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,6,2.13
+GP72,Katainen,2011,2010,28190,digitalisation,Digitalisation,digitalisaatio,new_paradigm,8,2.84
+GP72,Katainen,2011,2010,28190,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP72,Katainen,2011,2010,28190,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,25,8.87
+GP72,Katainen,2011,2010,28190,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,1,0.35
+GP73,Stubb,2014,2010,1957,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,1,5.11
+GP73,Stubb,2014,2010,1957,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,research_development,R&D,tutkimus ja kehitys,core,0,0.0
+GP73,Stubb,2014,2010,1957,innovation,Innovation (any),innovaatio,core,0,0.0
+GP73,Stubb,2014,2010,1957,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP73,Stubb,2014,2010,1957,knowledge_competence,Knowledge and competence,osaaminen,nis_era,6,30.66
+GP73,Stubb,2014,2010,1957,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP73,Stubb,2014,2010,1957,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP73,Stubb,2014,2010,1957,competitiveness,Competitiveness,kilpailukyky,cross_cutting,7,35.77
+GP73,Stubb,2014,2010,1957,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,2,10.22
+GP73,Stubb,2014,2010,1957,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,2,10.22
+GP73,Stubb,2014,2010,1957,growth_companies,Growth companies,kasvuyritys,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,startup,Start-ups,startup-yritys,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,venture_capital,Venture capital,pääomasijoitus,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,ecosystem,Ecosystem,ekosysteemi,new_paradigm,1,5.11
+GP73,Stubb,2014,2010,1957,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,digitalisation,Digitalisation,digitalisaatio,new_paradigm,3,15.33
+GP73,Stubb,2014,2010,1957,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP73,Stubb,2014,2010,1957,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,4,20.44
+GP73,Stubb,2014,2010,1957,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP74,Sipilä,2015,2010,17815,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,2,1.12
+GP74,Sipilä,2015,2010,17815,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP74,Sipilä,2015,2010,17815,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP74,Sipilä,2015,2010,17815,research_development,R&D,tutkimus ja kehitys,core,4,2.25
+GP74,Sipilä,2015,2010,17815,innovation,Innovation (any),innovaatio,core,18,10.1
+GP74,Sipilä,2015,2010,17815,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP74,Sipilä,2015,2010,17815,knowledge_competence,Knowledge and competence,osaaminen,nis_era,26,14.59
+GP74,Sipilä,2015,2010,17815,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP74,Sipilä,2015,2010,17815,cluster,Clusters and centres of expertise,klusteri,nis_era,1,0.56
+GP74,Sipilä,2015,2010,17815,competitiveness,Competitiveness,kilpailukyky,cross_cutting,28,15.72
+GP74,Sipilä,2015,2010,17815,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,4,2.25
+GP74,Sipilä,2015,2010,17815,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,12,6.74
+GP74,Sipilä,2015,2010,17815,growth_companies,Growth companies,kasvuyritys,new_paradigm,2,1.12
+GP74,Sipilä,2015,2010,17815,startup,Start-ups,startup-yritys,new_paradigm,1,0.56
+GP74,Sipilä,2015,2010,17815,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,4,2.25
+GP74,Sipilä,2015,2010,17815,venture_capital,Venture capital,pääomasijoitus,new_paradigm,1,0.56
+GP74,Sipilä,2015,2010,17815,ecosystem,Ecosystem,ekosysteemi,new_paradigm,0,0.0
+GP74,Sipilä,2015,2010,17815,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,2,1.12
+GP74,Sipilä,2015,2010,17815,digitalisation,Digitalisation,digitalisaatio,new_paradigm,24,13.47
+GP74,Sipilä,2015,2010,17815,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,0,0.0
+GP74,Sipilä,2015,2010,17815,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP74,Sipilä,2015,2010,17815,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,7,3.93
+GP74,Sipilä,2015,2010,17815,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,0,0.0
+GP75,Rinne,2019,2010,38750,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,3,0.77
+GP75,Rinne,2019,2010,38750,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,0,0.0
+GP75,Rinne,2019,2010,38750,science_policy,Science policy,tiedepolitiikka,old_paradigm,2,0.52
+GP75,Rinne,2019,2010,38750,research_development,R&D,tutkimus ja kehitys,core,9,2.32
+GP75,Rinne,2019,2010,38750,innovation,Innovation (any),innovaatio,core,49,12.65
+GP75,Rinne,2019,2010,38750,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,0,0.0
+GP75,Rinne,2019,2010,38750,knowledge_competence,Knowledge and competence,osaaminen,nis_era,82,21.16
+GP75,Rinne,2019,2010,38750,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP75,Rinne,2019,2010,38750,cluster,Clusters and centres of expertise,klusteri,nis_era,2,0.52
+GP75,Rinne,2019,2010,38750,competitiveness,Competitiveness,kilpailukyky,cross_cutting,33,8.52
+GP75,Rinne,2019,2010,38750,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,6,1.55
+GP75,Rinne,2019,2010,38750,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,13,3.35
+GP75,Rinne,2019,2010,38750,growth_companies,Growth companies,kasvuyritys,new_paradigm,5,1.29
+GP75,Rinne,2019,2010,38750,startup,Start-ups,startup-yritys,new_paradigm,2,0.52
+GP75,Rinne,2019,2010,38750,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,0,0.0
+GP75,Rinne,2019,2010,38750,venture_capital,Venture capital,pääomasijoitus,new_paradigm,2,0.52
+GP75,Rinne,2019,2010,38750,ecosystem,Ecosystem,ekosysteemi,new_paradigm,15,3.87
+GP75,Rinne,2019,2010,38750,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,12,3.1
+GP75,Rinne,2019,2010,38750,digitalisation,Digitalisation,digitalisaatio,new_paradigm,55,14.19
+GP75,Rinne,2019,2010,38750,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,8,2.06
+GP75,Rinne,2019,2010,38750,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP75,Rinne,2019,2010,38750,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,84,21.68
+GP75,Rinne,2019,2010,38750,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,3,0.77
+GP77,Orpo,2023,2020,55383,industrial_policy,Industrial policy,teollisuuspolitiikka,old_paradigm,9,1.63
+GP77,Orpo,2023,2020,55383,technology_policy,Technology policy,teknologiapolitiikka,old_paradigm,2,0.36
+GP77,Orpo,2023,2020,55383,science_policy,Science policy,tiedepolitiikka,old_paradigm,0,0.0
+GP77,Orpo,2023,2020,55383,research_development,R&D,tutkimus ja kehitys,core,18,3.25
+GP77,Orpo,2023,2020,55383,innovation,Innovation (any),innovaatio,core,35,6.32
+GP77,Orpo,2023,2020,55383,national_innovation_system,National innovation system,kansallinen innovaatiojärjestelmä,nis_era,1,0.18
+GP77,Orpo,2023,2020,55383,knowledge_competence,Knowledge and competence,osaaminen,nis_era,79,14.26
+GP77,Orpo,2023,2020,55383,information_society,Information society,tietoyhteiskunta,nis_era,0,0.0
+GP77,Orpo,2023,2020,55383,cluster,Clusters and centres of expertise,klusteri,nis_era,0,0.0
+GP77,Orpo,2023,2020,55383,competitiveness,Competitiveness,kilpailukyky,cross_cutting,53,9.57
+GP77,Orpo,2023,2020,55383,internationalisation,Internationalisation,kansainvälistyminen,cross_cutting,7,1.26
+GP77,Orpo,2023,2020,55383,entrepreneurship,Entrepreneurship,yrittäjyys,new_paradigm,18,3.25
+GP77,Orpo,2023,2020,55383,growth_companies,Growth companies,kasvuyritys,new_paradigm,5,0.9
+GP77,Orpo,2023,2020,55383,startup,Start-ups,startup-yritys,new_paradigm,1,0.18
+GP77,Orpo,2023,2020,55383,commercialisation,Commercialisation,kaupallistaminen,new_paradigm,1,0.18
+GP77,Orpo,2023,2020,55383,venture_capital,Venture capital,pääomasijoitus,new_paradigm,3,0.54
+GP77,Orpo,2023,2020,55383,ecosystem,Ecosystem,ekosysteemi,new_paradigm,3,0.54
+GP77,Orpo,2023,2020,55383,rdi,RDI (TKI),tutkimus-kehittämis- ja innovaatiotoiminta,new_paradigm,34,6.14
+GP77,Orpo,2023,2020,55383,digitalisation,Digitalisation,digitalisaatio,new_paradigm,86,15.53
+GP77,Orpo,2023,2020,55383,artificial_intelligence,Artificial intelligence,tekoäly,new_paradigm,11,1.99
+GP77,Orpo,2023,2020,55383,deep_tech,Deep tech,syväteknologia,new_paradigm,0,0.0
+GP77,Orpo,2023,2020,55383,sustainability,Sustainability and green transition,kestävä kehitys,new_paradigm,18,3.25
+GP77,Orpo,2023,2020,55383,rd_target,R&D spending target,T&K-menotavoite,cross_cutting,6,1.08

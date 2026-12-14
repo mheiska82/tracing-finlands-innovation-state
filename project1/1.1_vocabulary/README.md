@@ -4,6 +4,7 @@
 
 - **Results:** [Dashboard 1](https://claude.ai/artifact/8K3c4xNdN4Ppdoh8b2S1rr)
 - **Outputs:** [`data/`](data/) (per-document counts, decade rates, example passages)
+- **Saved result:** [`data/programme_concepts_v2.csv`](data/programme_concepts_v2.csv), mentions of 23 concepts in each of the 30 programmes, per 10,000 words (the counts behind the dashboards). The other output files are rebuilt by the script below.
 - **Code:** shared [`scripts/vocabulary.py`](../../scripts/vocabulary.py) and [`vocab/concepts.csv`](../../vocab/concepts.csv)
 
 ```bash

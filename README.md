@@ -4,7 +4,7 @@ An AI research tool for Finnish innovation-policy history (1960s–today), built
 
 It is a personal side project. It uses public data only, and it does not profile named individuals.
 
-**Start here:** [the full narrative dashboard](https://claude.ai/artifact/Mwxp27CDnwW6WLswLBUBch) (35 years of words and money, on one page) and [the write-up for different audiences](https://claude.ai/artifact/YAkJ731Pg9eWpAxmSECEBG). Both are private until shared.
+**Start here:** [the full narrative dashboard](https://claude.ai/artifact/Mwxp27CDnwW6WLswLBUBch) (35 years of words and money, on one page), and [Words first, money later](https://claude.ai/artifact/5G6CEHCLJZcgXAUEWS1RCS) (R&D promises against state R&D money, with every claim's Finnish source sentence). An offline copy of the second is in [dashboard/](dashboard/).
 
 ## Two projects
 
@@ -13,8 +13,8 @@ It is a personal side project. It uses public data only, and it does not profile
 | Documents | 30 *hallitusohjelmat*, 1961–2023 | 15 Council reviews and decisions, 1973–2026 (4 counted so far) |
 | Overview | [project1/PROJECT1.md](project1/PROJECT1.md) | [project2/PROJECT2.md](project2/PROJECT2.md) |
 | Corpus list | [project1/corpus/programmes.csv](project1/corpus/programmes.csv) | [project2/corpus/council.csv](project2/corpus/council.csv) |
-| Results | [Dashboard 1](https://claude.ai/artifact/8K3c4xNdN4Ppdoh8b2S1rr) (vocabulary) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) (theory of prosperity) · [Dashboard 4](https://claude.ai/artifact/9kvnpVHKr248vjyVSJgyCe) (R&D said vs funded) | [Dashboard 2](https://claude.ai/artifact/QuE38nxXvvPoXBvLtKEMpB) |
-| Sub-projects | [1.1 Vocabulary](project1/1.1_vocabulary/README.md) · [1.2 Paradigms (theory of prosperity, analysis v3)](project1/1.2_paradigms/analysis_q2_v3.md) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) · [Said vs funded](project1/1.2_paradigms/said_vs_funded.md) ([Dashboard 4](https://claude.ai/artifact/9kvnpVHKr248vjyVSJgyCe), [story](https://claude.ai/artifact/5G6CEHCLJZcgXAUEWS1RCS)) · [1.3 Continuity (analysis v1)](project1/1.3_continuity/analysis_q3_v1.md) | [project2/docs/](project2/docs/) |
+| Results | [Dashboard 1](https://claude.ai/artifact/8K3c4xNdN4Ppdoh8b2S1rr) (vocabulary) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) (theory of prosperity) · [Words first, money later](https://claude.ai/artifact/5G6CEHCLJZcgXAUEWS1RCS) (R&D said vs funded) | [Dashboard 2](https://claude.ai/artifact/QuE38nxXvvPoXBvLtKEMpB) |
+| Sub-projects | [1.1 Vocabulary](project1/1.1_vocabulary/README.md) · [1.2 Paradigms (theory of prosperity, analysis v3)](project1/1.2_paradigms/analysis_q2_v3.md) · [Dashboard 3](https://claude.ai/artifact/U9PoQKHgZxME1N3U4j6wpZ) · [Said vs funded](project1/1.2_paradigms/said_vs_funded.md) ([story](https://claude.ai/artifact/5G6CEHCLJZcgXAUEWS1RCS)) · [1.3 Continuity (analysis v1)](project1/1.3_continuity/analysis_q3_v1.md) | [project2/docs/](project2/docs/) |
 
 The two series are different genres: coalition agreements versus expert policy guidelines. They are analysed separately, and compared only government by government.
 
